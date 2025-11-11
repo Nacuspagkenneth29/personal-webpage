@@ -1,0 +1,226 @@
+:root {
+    --text-color: #1a1c20;
+    --link-color: #4a78ee;
+    --background-color: #d9ffb3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'poppins', sans-serif;
+    background-color: var(--background-color);
+}
+
+a {
+    color: var(--link-color);
+    text-decoration: none;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    height: 80px;
+}
+
+nav .left a {
+    color: var(--text-color);
+    font-size: 24px;
+    font-weight: 600;
+}
+
+nav .right a {
+    color: var(--text-color);
+    margin: 0 10px;
+}
+
+nav .right a:last-child {
+    color: var(--background-color);
+    background-color: var(--text-color);
+    padding: 5px 15px;
+    border-radius: 5px;
+}
+
+nav .right a span {
+    margin-left: 5px;
+}
+
+/* section1:main page */
+.main-page-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    margin: 50px 0;
+    margin-bottom: 100px;
+    gap: 40px;
+}
+
+.main-page-section .text {
+    flex: 5;
+}
+
+.main-page-section .text h2 {
+    font-size: 45px;
+}
+
+.main-page-section .text .links {
+    margin-top: 25px;
+}
+
+.main-page-section .text .links a {
+    display: inline-block;
+    padding: 5px 10px;
+    border: 2px solid var(--link-color);
+    border-radius: 5px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    transition: .1s;
+}
+
+.main-page-section .text .links a:hover {
+    color: var(--text-color);
+    border: 2px solid var(--text-color);
+}
+
+.main-page-section .headshot {
+    flex: 2;
+    display: flex;
+    justify-content: right;
+}
+
+.main-page-section .headshot img {
+    border-radius: 85%;
+    width: 350px;
+}
+
+@media (max-width: 850px) {
+    /* section 1: main page */
+    .main-page-section .text h2 {
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 740px) {
+    /* section 1: main page */
+    .main-page-section {
+        flex-direction: column-reverse;
+        font-size: 35px;
+    }
+
+    .main-page-section .headshot img {
+        width: 300px;
+    }
+}
+
+/* section 2: info */
+.information-section {
+    padding: 0 50px;
+    margin-bottom: 100px;
+}
+
+.information-section h2 {
+    text-align: center;
+    font-size: 35px;
+}
+
+.information-section .text {
+    text-align: center;
+    font-size: 20px;
+}
+
+/* Section 3: Projects */
+.projects-section {
+    padding: 0 50px;
+    margin-bottom: 100px;
+}
+
+.projects-section h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+/* Both groups stacked vertically */
+.projects-section .group,
+.projects-section .group-2 {
+    display: flex;
+    flex-direction: column; /* stack image above text */
+    align-items: center;    /* center horizontally */
+    gap: 20px;              /* space between image and text */
+}
+
+.projects-section .group .art-detail-1,
+.projects-section .group-2 .art-detail-2 {
+    text-align: center;
+}
+
+.projects-section .group .text,
+.projects-section .group-2 .text-2 {
+    text-align: center;
+}
+
+.projects-section .group .art-detail-1 img,
+.projects-section .group-2 .art-detail-2 img {
+    width: 450px;
+    object-fit: cover;
+}
+
+/* section 4: Contact */
+.contact-section {
+    padding: 0 50px;
+    margin-bottom: 100px;
+}
+
+.contact-section h2 {
+    font-style: 35px;
+}
+
+.contact-section .group {
+    display: flex;
+}
+
+.contact-section .text {
+    text-align: center;
+    font-size: 20;
+}
+
+@media (max-width: 600px) {
+    /* navbar */
+    nav {
+        padding: 0 20px;
+    }
+
+    nav .right a {
+        font-size: 22px;
+    }
+
+        nav .right a:last-child {
+        color: var(--text-color);
+        background-color: transparent;
+        padding: 0;
+    }
+
+    nav .right a span {
+        display: none;
+    }
+
+    /* section 1: main page */
+    .main-page-section {
+        padding: 0 20px;
+    }
+
+    .main-page-section .text h2 {
+        font-size: 30px;
+    }
+}
+
